@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review carousel</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <main>
+        <div class="title"><h1>Our Reviews</h1></div>
+        <hr>
+        <section class="container">
+            <div class="review-box">
+                <div class="image">
+                    <img src="" alt="profile" id="reviewer-img">
+                </div>
+                <div class="review-detail">
+                    <h2 class="reviewer-name"></h2>
+                    <h4 class="reviewer-job"></h4>
+                    <div class="review-text">
+                        <p></p>
+                    </div>
+                    <div class="buttons-nav">
+                        <button id="prevBtn" onclick="showPrevReview()"><</button>
+                        <button id="nextBtn" onclick="showNextReview()">></button>
+                        <button id="surprise" onclick="showRandomReview()">Surprise Me</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
